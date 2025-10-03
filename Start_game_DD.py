@@ -58,7 +58,7 @@ msg = f"""
 {"Возраст:":-<10}{person['age']:->40}
 """
 print(msg)
-
+print(msg)
 
 
 
